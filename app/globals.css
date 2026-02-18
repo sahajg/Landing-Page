@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Color Tokens */
+  --color-bg-primary: #0B0B0B;
+  --color-bg-secondary: #111111;
+  --color-bg-card: #161616;
+
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #CFCFCF;
+  --color-text-muted: #9B9B9B;
+
+  --color-accent-green: #2ECC71;
+  --color-accent-green-dark: #25B863;
+  --color-accent-red: #E74C3C;
+
+  --color-border-subtle: #2A2A2A;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+
+  /* Extended Colors */
+  --color-bg-primary: var(--color-bg-primary);
+  --color-bg-secondary: var(--color-bg-secondary);
+  --color-bg-card: var(--color-bg-card);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+
+  --color-accent-green: var(--color-accent-green);
+  --color-accent-green-dark: var(--color-accent-green-dark);
+  --color-accent-red: var(--color-accent-red);
+
+  --color-border-subtle: var(--color-border-subtle);
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
